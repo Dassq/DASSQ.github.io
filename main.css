@@ -1,0 +1,117 @@
+/* Общие стили для тела страницы */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a2e; 
+    color: #ffffff; 
+    font-family: Arial, sans-serif; 
+}
+
+/* Стиль для шапки */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #2e3a59; 
+}
+
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+
+.title {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin-right: 10px;
+    color: #ffffff;
+}
+
+/* Иконка логотипа */
+.icon {
+    width: 40px;
+    height: 40px;
+}
+
+/* Контейнер профиля */
+.profile-container {
+    /* при необходимости можно добавить стили */
+}
+
+/* Изображение профиля */
+.profile-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%; /* круглая форма */
+    object-fit: cover;
+    border: 2px solid #ffffff; /* рамка вокруг профиля */
+}
+
+/* Общие стили для секций */
+.section {
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+/* Заголовки разделов */
+.section-title {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    color: #dcdde1;
+}
+
+/* Контейнер карточек */
+.cards {
+    display: flex;
+    flex-wrap: nowrap; /* все карточки в одну линию */
+    overflow-x: auto; /* горизонтальный скролл при переполнении */
+    gap: 15px; /* промежутки между карточками */
+}
+
+/* Стиль карточки */
+.card {
+    flex: 0 0 auto; 
+    width: 150px;
+    background-color: #2e3a59;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+/* Эффект при наведении */
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+}
+
+/* Центрирование изображений внутри карточек */
+.card img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* Название книги */
+.card p {
+    font-size: 0.9em;
+    text-align: center;
+    margin: 0;
+    color: #ffffff;
+}
+
+/* Центрирование изображений в шапке (логотип) */
+.logo-container img {
+    display: block;
+    margin: 0 auto;
+}

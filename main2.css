@@ -1,0 +1,149 @@
+/* Общие стили */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #1a1a2e;
+  font-family: Arial, sans-serif;
+  color: #fff;
+}
+
+/* Шапка */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2e3a59;
+  padding: 15px 20px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.title {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #fff;
+  margin-right: 10px;
+}
+
+.icon {
+  width: 50px;
+  height: 50px;
+}
+
+.profile-container {
+  /* Можно стилизовать при необходимости */
+}
+
+.profile-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+}
+
+/* Раздел "Вам может понравиться" */
+.section {
+  padding: 20px;
+}
+
+.section-title {
+  font-size: 1.5em;
+  margin-bottom: 15px;
+  color: #dcdde1;
+}
+
+/* Карточка книги */
+.book-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #2e3a59;
+  border-radius: 10px;
+  padding: 10px;
+  width: 150px;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.book-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+}
+
+.book-card img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+/* Стили для ссылок, выглядящих как кнопки */
+.read-button {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #4CAF50; /* зеленый цвет */
+  color: #fff;
+  text-decoration: none; /* убираем подчеркивание */
+  border-radius: 5px;
+  font-size: 1em;
+  transition: background-color 0.2s;
+  cursor: pointer;
+}
+
+.read-button:hover {
+  background-color: #45a049; /* чуть темнее при наведении */
+}
+
+/* Описание */
+.description {
+  max-width: 600px;
+  font-size: 1em;
+  line-height: 1.4;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+/* Цитаты */
+.quotes-section {
+  background-color: #2e3a59;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+.quote {
+  background-color: #3a4b6b;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  font-style: italic;
+  font-size: 1em;
+  line-height: 1.4;
+}
+
+/* Темы */
+.categories {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px;
+}
+
+.category-btn {
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.category-btn:hover {
+  background-color: #45a049;
+}

@@ -1,0 +1,59 @@
+/* Общие стили */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0d1b2a; 
+  font-family: Georgia, serif; 
+  color: #f0f0f0; 
+  line-height: 1.6;
+}
+
+/* контейнер для чтения */
+.reader-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background-color: #152238; /* чуть светлее фона для выделения */
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+/* шапка сайта */
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.title {
+  font-size: 2em;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* стиль текста для чтения */
+.text-content {
+  font-size: 1.2em;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+/* параграфы */
+.text-content p {
+  margin-bottom: 20px;
+  text-indent: 30px; /* отступ для начала строки */
+}
+
+/* Можно добавить стиль для выделения или украшения */
+@media(max-width: 850px){
+  .reader-container {
+    padding: 20px 10px;
+  }
+}
